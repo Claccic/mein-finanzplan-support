@@ -1,0 +1,21 @@
+:root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; color: #1b2722; background: #f7fafb; line-height: 1.55; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #00527a; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #128366; outline-offset: 3px; }
+header { border-bottom: 1px solid #dce3df; background: white; }
+.bar { max-width: 960px; margin: auto; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.brand { font-weight: 700; color: #002941; text-decoration: none; font-size: 19px; }
+nav { display: flex; gap: 24px; flex-wrap: wrap; font-size: 15px; }
+main { max-width: 840px; margin: auto; padding: 36px 24px 72px; }
+h1 { font-size: 36px; line-height: 1.15; margin: 32px 0 12px; }
+h2 { font-size: 22px; margin: 34px 0 10px; }
+p { max-width: 68ch; overflow-wrap: break-word; }
+.lead { color: #52635a; font-size: 18px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin: 20px 0; }
+.button { display: inline-block; background: #002941; color: white; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+footer { border-top: 1px solid #dce3df; padding: 22px 24px; color: #52635a; font-size: 14px; }
+footer div { max-width: 960px; margin: auto; }
+@media (max-width: 520px) { h1 { font-size: 30px; } .bar { align-items: flex-start; } nav { gap: 16px; } }
+
+nav a[aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
